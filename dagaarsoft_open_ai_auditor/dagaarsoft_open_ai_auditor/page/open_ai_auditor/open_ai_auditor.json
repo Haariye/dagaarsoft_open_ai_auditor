@@ -1,0 +1,30 @@
+{
+  "content": null,
+  "creation": "2026-07-18 00:00:00.000000",
+  "docstatus": 0,
+  "doctype": "Page",
+  "idx": 0,
+  "modified": "2026-07-18 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "DagaarSoft Open AI Auditor",
+  "name": "open-ai-auditor",
+  "owner": "Administrator",
+  "page_name": "open-ai-auditor",
+  "roles": [
+    {
+      "role": "Accounts Manager"
+    },
+    {
+      "role": "System Manager"
+    },
+    {
+      "role": "Accounts User"
+    }
+  ],
+  "script": null,
+  "standard": "Yes",
+  "style": null,
+  "system_page": 0,
+  "title": "DagaarSoft Open AI Auditor"
+}
+

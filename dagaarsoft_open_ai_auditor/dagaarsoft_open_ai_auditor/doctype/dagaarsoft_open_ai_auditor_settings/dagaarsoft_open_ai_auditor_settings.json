@@ -1,0 +1,87 @@
+{
+  "actions": [],
+  "allow_rename": 0,
+  "creation": "2026-07-18 00:00:00.000000",
+  "doctype": "DocType",
+  "editable_grid": 1,
+  "engine": "InnoDB",
+  "field_order": [
+    "api_section",
+    "openai_api_key",
+    "default_model",
+    "audit_section",
+    "default_materiality_amount",
+    "default_materiality_percent",
+    "default_max_rows_per_extract"
+  ],
+  "fields": [
+    {
+      "fieldname": "api_section",
+      "fieldtype": "Section Break",
+      "label": "OpenAI"
+    },
+    {
+      "description": "Stored encrypted by ERPNext. Do not paste this key into chat.",
+      "fieldname": "openai_api_key",
+      "fieldtype": "Password",
+      "label": "OpenAI API Key"
+    },
+    {
+      "default": "gpt-5.6-terra",
+      "fieldname": "default_model",
+      "fieldtype": "Data",
+      "label": "Default Model"
+    },
+    {
+      "fieldname": "audit_section",
+      "fieldtype": "Section Break",
+      "label": "Audit Defaults"
+    },
+    {
+      "default": "1000",
+      "fieldname": "default_materiality_amount",
+      "fieldtype": "Currency",
+      "label": "Default Materiality Amount"
+    },
+    {
+      "default": "10",
+      "fieldname": "default_materiality_percent",
+      "fieldtype": "Float",
+      "label": "Default Materiality Percent"
+    },
+    {
+      "default": "200",
+      "fieldname": "default_max_rows_per_extract",
+      "fieldtype": "Int",
+      "label": "Default Max Rows Per Extract"
+    }
+  ],
+  "hide_toolbar": 0,
+  "idx": 0,
+  "issingle": 1,
+  "links": [],
+  "modified": "2026-07-18 00:00:00.000000",
+  "modified_by": "Administrator",
+  "module": "DagaarSoft Open AI Auditor",
+  "name": "DagaarSoft Open AI Auditor Settings",
+  "owner": "Administrator",
+  "permissions": [
+    {
+      "create": 1,
+      "delete": 0,
+      "email": 1,
+      "export": 1,
+      "print": 1,
+      "read": 1,
+      "role": "System Manager",
+      "share": 1,
+      "write": 1
+    }
+  ],
+  "quick_entry": 0,
+  "sort_field": "modified",
+  "sort_order": "DESC",
+  "states": [],
+  "track_changes": 1
+}
+
